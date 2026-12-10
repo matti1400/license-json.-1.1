@@ -1,0 +1,17 @@
+{
+  "kontakt": "Matti, 072-852 99 59",
+  "licenser": [
+    {
+      "namn": "Kund 00",
+      "hash": "868c247f5914d2b56c00d711f9040e3611bf0ecf4278d2c52e110e73250533b8",
+      "aktiv": true,
+      "skapad": "2026-12-10"
+    },
+    {
+      "namn": "Kund 01",
+      "hash": "2a0625065be2b60eeb6b77e4bf8a30cd964cf4a7163f01ff81a934bbfc2b4bf5",
+      "aktiv": true,
+      "skapad": "2026-12-10"
+    }
+  ]
+} 
